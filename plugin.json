@@ -1,0 +1,13 @@
+{
+  "id": "backgroundApps",
+  "name": "Background Apps",
+  "description": "Show configured background AppImage processes in DankBar with terminate actions.",
+  "version": "1.0.0",
+  "author": "Contributors",
+  "type": "widget",
+  "capabilities": ["dankbar-widget", "background-processes"],
+  "component": "./BackgroundApps.qml",
+  "icon": "apps",
+  "settings": "./BackgroundAppsSettings.qml",
+  "permissions": ["settings_read", "settings_write", "process"]
+}
